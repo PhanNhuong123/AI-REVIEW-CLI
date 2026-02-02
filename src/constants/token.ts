@@ -1,0 +1,5 @@
+export const GEMINI_API_KEY = "GEMINI_API_KEY";
+export const OPENAI_API_KEY = "OPENAI_API_KEY";
+export const GROQ_API_KEY = "GROQ_API_KEY";
+export const MISTRAL_API_KEY = "MISTRAL_API_KEY";
+export const TOGETHER_API_KEY = "TOGETHER_API_KEY";
